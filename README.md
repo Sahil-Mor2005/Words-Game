@@ -1,6 +1,9 @@
 # Wordflow
 
-A local Streamlit version of the word scramble game.
+A word scramble game built with Python and Streamlit
+
+# Play -->
+https://wordflow-sahil.streamlit.app/
 
 ## Run it
 
